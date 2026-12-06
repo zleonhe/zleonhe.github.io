@@ -183,3 +183,32 @@ in the shared Honors and Awards list without advising annotations.
 
 MLCAD 2023 event dates were corrected from the accidentally copied ICCAD dates
 to September 11–13, 2023, per the linked Bei Yu publication list.
+
+## Resource and metadata audit (2026-12-06)
+
+- Public PDF links for eight journal articles, DATE 2023 GPU-DRC slides and the
+  AutoGraph poster were matched by title and version against
+  [Bei Yu's publication list](https://www.cse.cuhk.edu.hk/~byu/publications.html).
+  Linked PDFs were opened and their first-page titles checked; available issue
+  metadata was recorded without changing the compact citation format.
+- One-Token Rollout is in **Findings of EMNLP 2026**, not the main conference
+  proceedings. Venue, DOI, pages and PDF follow the
+  [ACL Anthology record](https://aclanthology.org/2026.findings-emnlp.1938/).
+- SGLayout's PDF and ICCAD DOI follow its
+  [author-submitted arXiv record](https://arxiv.org/abs/2611.25410).
+  The PDF link is an arXiv copy, not claimed to be a publisher download.
+- `ko2019deep` now uses the final issue year **2020**, volume 31, issue 7,
+  pages 2665–2671, following the
+  [TU Delft final published version](https://repository.tudelft.nl/file/File_831d9895-48bf-406c-b457-164162242517).
+  This supersedes the earlier 2019 year retained during reconciliation. The
+  BibTeX key and website anchor remain unchanged. The DOI contains 2019 and
+  Crossref still has early-publication metadata; neither determines the issue year.
+- UniMoCo's code link follows the repository linked from its
+  [arXiv abstract](https://arxiv.org/abs/2505.11815).
+- Existing ChatFCM camera-ready and Multi-Granularity KG paper/slides use local
+  public copies; other newly found resources remain external links. The local
+  papers' DOI fields were verified from their PDFs; MultiGranKG code was verified
+  against its official repository. Slides mislabeled as posters for Infusing
+  EDA Knowledge and CombRewriter were corrected.
+- No new papers or inferred conference acceptances were added in this audit.
+  FormalPCell, FabDR and Role-MoE-V keep their existing accepted status.

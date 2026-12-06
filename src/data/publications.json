@@ -78,11 +78,16 @@
       "Bei Yu"
     ],
     "title": "One-Token Rollout: Guiding Supervised Fine-Tuning of LLMs with Policy Gradient",
-    "titleUrl": null,
-    "venue": "Empirical Methods in Natural Language Processing (EMNLP)",
+    "titleUrl": "https://doi.org/10.18653/2026.findings-emnlp.1938",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
     "location": "Budapest, Hungary, Oct. 24–29, 2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2026.findings-emnlp.1938.pdf"
+      }
+    ],
     "label": "C40",
     "cvOrder": 6
   },
@@ -107,11 +112,20 @@
       "Bei Yu"
     ],
     "title": "ChatFCM: Comprehension-Synthesis Decoupling for LLM-Based Functional Coverage Model Generation",
-    "titleUrl": null,
+    "titleUrl": "https://doi.org/10.1145/3831252.3834070",
     "venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
     "location": "San Jose, CA, USA, Nov. 8–12, 2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "/papers/pu2026chatfcm.pdf"
+      },
+      {
+        "label": "Slides",
+        "url": "/slides/pu2026chatfcm.pdf"
+      }
+    ],
     "label": "C43",
     "cvOrder": 3
   },
@@ -132,11 +146,24 @@
       "Bei Yu"
     ],
     "title": "A Multi-Granularity Retrieval Augmented Generation Framework for EDA Tasks Leveraging Knowledge Graph",
-    "titleUrl": null,
+    "titleUrl": "https://doi.org/10.1145/3831252.3834019",
     "venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
     "location": "San Jose, CA, USA, Nov. 8–12, 2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "/papers/huang2026multigranularity.pdf"
+      },
+      {
+        "label": "Slides",
+        "url": "/slides/huang2026multigranularity.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/meaqual/MultiGranKG"
+      }
+    ],
     "label": "C42",
     "cvOrder": 4
   },
@@ -156,11 +183,20 @@
       "Bei Yu"
     ],
     "title": "SGLayout: Schema-Guided Closed-Loop Refinement for LLM-Driven Parameterized Layout Generation",
-    "titleUrl": null,
+    "titleUrl": "https://doi.org/10.1145/3831252.3834067",
     "venue": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD)",
     "location": "San Jose, CA, USA, Nov. 8–12, 2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2611.25410"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.25410"
+      }
+    ],
     "label": "C41",
     "cvOrder": 5
   },
@@ -188,7 +224,12 @@
     "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
     "location": "2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J195-TCAD2026-FabGPT.pdf"
+      }
+    ],
     "label": "J13",
     "cvOrder": 0
   },
@@ -273,7 +314,7 @@
         "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C315-ISPD2026-MultiRAG.pdf"
       },
       {
-        "label": "Poster",
+        "label": "Slides",
         "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C315-ISPD2026-MultiRAG-slides.pdf"
       }
     ],
@@ -303,7 +344,7 @@
         "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C305-ASPDAC2026-CombRewriter.pdf"
       },
       {
-        "label": "Poster",
+        "label": "Slides",
         "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C305-ASPDAC2026-CombRewriter-slides.pdf"
       }
     ],
@@ -331,7 +372,12 @@
     "venue": "ACM Transactions on Design Automation of Electronic Systems (TODAES)",
     "location": "2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J173-TODAES2026-CV-EVO.pdf"
+      }
+    ],
     "label": "J12",
     "cvOrder": 1
   },
@@ -355,7 +401,12 @@
     "venue": "ACM Transactions on Design Automation of Electronic Systems (TODAES)",
     "location": "2026.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J163-TODAES2026-BTAssign.pdf"
+      }
+    ],
     "label": "J11",
     "cvOrder": 2
   },
@@ -542,7 +593,12 @@
     "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
     "location": "2025.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J152-TCAD2025-CragEDA.pdf"
+      }
+    ],
     "label": "J10",
     "cvOrder": 3
   },
@@ -563,9 +619,14 @@
     "venue": "ACM Transactions on Design Automation of Electronic Systems (TODAES)",
     "location": "2025.",
     "note": "Editor's Pick",
-    "links": [],
-    "label": "J9",
-    "cvOrder": 4
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J146-TODAES2025-LLM-EDA.pdf"
+      }
+    ],
+    "label": "J8",
+    "cvOrder": 5
   },
   {
     "id": "pub-40",
@@ -585,9 +646,14 @@
     "venue": "ACM Transactions on Design Automation of Electronic Systems (TODAES)",
     "location": "2025.",
     "note": "",
-    "links": [],
-    "label": "J8",
-    "cvOrder": 5
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J133-TODAES2025-EasyMRC.pdf"
+      }
+    ],
+    "label": "J7",
+    "cvOrder": 6
   },
   {
     "id": "pub-38",
@@ -691,9 +757,14 @@
     "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
     "location": "2025.",
     "note": "",
-    "links": [],
-    "label": "J7",
-    "cvOrder": 6
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J137-TCAD2025-IncreMacro.pdf"
+      }
+    ],
+    "label": "J9",
+    "cvOrder": 4
   },
   {
     "id": "pub-34",
@@ -858,7 +929,12 @@
     "venue": "arXiv:2505.11815",
     "location": "2025.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/HobbitQia/UniMoCo"
+      }
+    ],
     "label": "P2",
     "cvOrder": 2
   },
@@ -1361,8 +1437,8 @@
     "location": "2023.",
     "note": "",
     "links": [],
-    "label": "J3",
-    "cvOrder": 10
+    "label": "J2",
+    "cvOrder": 11
   },
   {
     "id": "pub-14",
@@ -1381,9 +1457,14 @@
     "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
     "location": "2023.",
     "note": "",
-    "links": [],
-    "label": "J2",
-    "cvOrder": 11
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/J87-TCAD2023-ReveGCN.pdf"
+      }
+    ],
+    "label": "J3",
+    "cvOrder": 10
   },
   {
     "id": "pub-13",
@@ -1407,6 +1488,10 @@
       {
         "label": "Paper",
         "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C158-DATE2023-DRC-GPU.pdf"
+      },
+      {
+        "label": "Slides",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C158-DATE2023-DRC-GPU-slides.pdf"
       }
     ],
     "label": "C12",
@@ -1437,6 +1522,10 @@
       {
         "label": "Slides",
         "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C155-AAAI2023-AutoGraph-slides.pdf"
+      },
+      {
+        "label": "Poster",
+        "url": "https://www.cse.cuhk.edu.hk/~byu/papers/C155-AAAI2023-AutoGraph-poster.pdf"
       }
     ],
     "label": "C11",
@@ -1680,7 +1769,7 @@
   {
     "id": "pub-3",
     "key": "ko2019deep",
-    "year": 2019,
+    "year": 2020,
     "category": "journal",
     "authors": [
       "Ching-Yun Ko",
@@ -1691,11 +1780,16 @@
       "Ngai Wong"
     ],
     "title": "Deep Model Compression and Inference Speedup of Sum-Product Networks on Tensor Trains",
-    "titleUrl": "https://ieeexplore.ieee.org/document/8793233",
+    "titleUrl": "https://doi.org/10.1109/TNNLS.2019.2928379",
     "venue": "IEEE Transactions on Neural Networks and Learning Systems (TNNLS)",
-    "location": "2019.",
+    "location": "2020.",
     "note": "",
-    "links": [],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://repository.tudelft.nl/file/File_831d9895-48bf-406c-b457-164162242517"
+      }
+    ],
     "label": "J1",
     "cvOrder": 12
   },
